@@ -1,12 +1,12 @@
-// import React, { useState, useRef, useEffect } from "react";
-// import { sendChatMessage } from "./api/chatApi";
-// import { playAudioFromText } from "./api/ttsApi";
+import React, { useState, useRef, useEffect } from "react";
+import { sendChatMessage } from "./api/chatApi";
+import { playAudioFromText } from "./api/ttsApi";
 
-// const App = () => {
-//   const [chatHistory, setChatHistory] = useState([]);
-//   const [userInput, setUserInput] = useState("");
-//   const [isSending, setIsSending] = useState(false);
-//   const chatMessagesRef = useRef(null);
+const App = () => {
+  const [chatHistory, setChatHistory] = useState([]);
+  const [userInput, setUserInput] = useState("");
+  const [isSending, setIsSending] = useState(false);
+  const chatMessagesRef = useRef(null);
 
   useEffect(() => {
     if (chatMessagesRef.current) {
